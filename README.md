@@ -53,6 +53,7 @@ Current `dev` differences from `main`:
 |---|---|---|---|
 | `plants.plt` | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565) (2026-11-10): 55 columns, `class` added, columns 28/50/52/53 renamed | `e8cbd13` and `aa4179fe`, carbon off | [Jeff Arnold, 2026-11-04](internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/README.md): database, parameter spreadsheet, notes |
 | `transplant.ops` | [`bab83f5`](https://github.com/swat-model/swatplus/commit/bab83f5) (2026-03-17): SWAT+ opens `transplant.ops` instead of `transplant.plt`; content unchanged | `aa4179fe`, carbon off | — |
+| `cal_parms.cal` | swatplus dev (between 62.0.0 and [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715)): `cal_parm_select.f90` replaced `usle_c` with `lmf_mat` and `bank_exp` with `w_yr`, so the two rows are renamed. The limits (0–1 for the `lmf_mat` fraction, 0–0.1 channel widths per year for `w_yr`) are provisional; SWAT+ dev currently overwrites `w_yr` with 0.02 before use | `aa4179fe`, carbon off | — |
 
 ## Proposing and changing records
 

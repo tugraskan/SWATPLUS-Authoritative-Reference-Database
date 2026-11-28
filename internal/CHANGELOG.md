@@ -17,6 +17,9 @@ request.
 * Every file SWAT+ reads (all but `salt.slt` and `metals.mtl`) was read without
   error by a gfortran build of swatplus `aa4179fe` (carbon off, refdata
   Clayton project with these files swapped in).
+* `cal_parms.cal`: `usle_c` and `bank_exp` are renamed to `lmf_mat` and `w_yr`,
+  the names SWAT+ dev's `cal_parm_select.f90` accepts. Their limits (0–1 and
+  0–0.1) are provisional physical bounds, not calibrated values.
 * Review notes added for `lum.dtl` (records `sprinkler_ilm` and `biomass` are
   not in `irr.ops` / `harv.ops`; SWAT+ dev now warns about the irrigation
   ones) and for the `herb_perennial` plants in `plants.plt`.
