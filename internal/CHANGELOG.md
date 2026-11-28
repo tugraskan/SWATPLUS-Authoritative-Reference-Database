@@ -9,6 +9,18 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-11-28 — dev checked against swatplus dev aa4179fe
+
+* `transplant.plt` is now `transplant.ops`, the name SWAT+ has opened since
+  swatplus `bab83f5` (2026-03-17); SWAT+ 62.0.0 still opened `transplant.plt`.
+  Content is unchanged.
+* Every file SWAT+ reads (all but `salt.slt` and `metals.mtl`) was read without
+  error by a gfortran build of swatplus `aa4179fe` (carbon off, refdata
+  Clayton project with these files swapped in).
+* Review notes added for `lum.dtl` (records `sprinkler_ilm` and `biomass` are
+  not in `irr.ops` / `harv.ops`; SWAT+ dev now warns about the irrigation
+  ones) and for the `herb_perennial` plants in `plants.plt`.
+
 ## 2026-11-13 — plants.plt moves to the SWAT+ dev 55-column layout
 
 * `plants.plt` now holds Jeff Arnold's updated plant database (email

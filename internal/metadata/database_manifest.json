@@ -141,7 +141,7 @@
       "notes": "Regenerated from the official SWAT+ Editor reference dataset; see bootstrap_sources.json."
     },
     {
-      "name": "transplant.plt",
+      "name": "transplant.ops",
       "category": "hru_parameter_database",
       "status": "available",
       "required": true,
@@ -149,7 +149,7 @@
       "source_format": "SWAT+ text database",
       "direct_read": true,
       "bootstrap_provenance_key": null,
-      "external_provenance_key": "transplant.plt",
+      "external_provenance_key": "transplant.ops",
       "notes": "Supplemental file not carried by the official SWAT+ Editor dataset. See external_sources.json."
     },
     {

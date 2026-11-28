@@ -40,6 +40,16 @@
       "file": "salt.slt",
       "note": "Supplemental, not in the official dataset (SWAT+ Editor does not create a salts_slt table). Confirmed unread by SWAT+ 62: input_file_module.f90 declares saltcom_db = 'salt.slt' but it is referenced nowhere else; the salt chemistry routines use Ksp constants hardcoded in salt_data_module.f90, not values read from this file. Four of its five Ksp values match those hardcoded constants; the CaSO4 value (0.0000493) differs from the source default (0.00007888). No functional consequence today; recorded for whenever this file is wired up.",
       "raised": "2026-08-05"
+    },
+    {
+      "file": "lum.dtl",
+      "note": "Serialized verbatim from the official dataset. Seventeen irrigate/irr_demand actions name the irr.ops record 'sprinkler_ilm', and the hay_harv harvest action names the harv.ops record 'biomass'; neither record exists in this repository's irr.ops or harv.ops (irr.ops has sprinkler_med, sprinkler_high, drip, furrow). SWAT+ leaves the record index at 0 in both cases. SWAT+ dev (swat-model/swatplus aa4179fe) now writes 17 'not found in irr.ops database' warnings to diagnostics.out for these actions (read test on aa4179fe, 2026-11-28); SWAT+ 62 gave no warning. Retained as-shipped, like the flo_con.dtl and scen_lu.dtl notes; a correction belongs upstream in the Editor dataset. The 10 'tillage' actions are now looked up in tillage.til on SWAT+ dev (SWAT+ 62 looked up only 'till'), so they work there without a data change.",
+      "raised": "2026-11-28"
+    },
+    {
+      "file": "plants.plt",
+      "note": "Seven records use plnt_typ 'herb_perennial', a type added on SWAT+ dev. In swat-model/swatplus aa4179fe it is recognized only by pl_dormant.f90 (dormancy start/end) and time_control.f90 (year-end years-to-maturity count); leaf growth, partitioning, root growth, nutrient demand and plant initialization treat it like an annual, and the dormancy branch adds above-ground mass to residue without removing it from the plant. These are source behaviours, not data errors; they are tracked in the user documentation's MODEL_ISSUES.md (tugraskan/SWATPlus-user-documentation, docs dev review) and the type page io-docs/introduction-1/databases/plants.plt/untitled-21.md. Recorded here so the dependency is visible when these records are reviewed.",
+      "raised": "2026-11-28"
     }
   ]
 }

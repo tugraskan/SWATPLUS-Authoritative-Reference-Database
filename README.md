@@ -45,11 +45,14 @@ modeling group maintaining and re-discovering the same corrections privately.
 * When a SWAT+ release includes those layouts (and the Editor can read them),
   `dev` is merged into `main`.
 
+`dev` was last checked against swatplus dev [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715) (2026-11-18): every file here that SWAT+ reads (all but `salt.slt` and `metals.mtl`) was read without error by a SWAT+ build of that commit (carbon off), and the reader changes since SWAT+ 62 were compared with these files.
+
 Current `dev` differences from `main`:
 
 | File | swatplus commit | Read-tested on | Source files |
 |---|---|---|---|
-| `plants.plt` | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565) (2026-11-10): 55 columns, `class` added, columns 28/50/52/53 renamed | `e8cbd13`, carbon off | [Jeff Arnold, 2026-11-04](internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/README.md): database, parameter spreadsheet, notes |
+| `plants.plt` | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565) (2026-11-10): 55 columns, `class` added, columns 28/50/52/53 renamed | `e8cbd13` and `aa4179fe`, carbon off | [Jeff Arnold, 2026-11-04](internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/README.md): database, parameter spreadsheet, notes |
+| `transplant.ops` | [`bab83f5`](https://github.com/swat-model/swatplus/commit/bab83f5) (2026-03-17): SWAT+ opens `transplant.ops` instead of `transplant.plt`; content unchanged | `aa4179fe`, carbon off | — |
 
 ## Proposing and changing records
 
@@ -102,7 +105,8 @@ Known differences are recorded in `internal/metadata/schema_drift_waivers.json`
 and reported on every run. **The one that matters today:** `plants.plt` has
 the 55-column layout SWAT+ dev reads since its 2026-11-10 update (`leaf_bm_fr`,
 `rt_depco`, `rsd_cov`, `bio_cov` in columns 28, 50, 52, 53 and a `class` column
-before `description`). The committed schema artifact is still SWAT+ 62's, and
+before `description`; the SWAT+ source and the user documentation call these
+`lmf_mat`, `rt_depco`, `ero_rsdfac`, `ero_biofac` and `vclass`). The committed schema artifact is still SWAT+ 62's, and
 SWAT+ Editor v4.0.x still writes and reads the older 54-column layout, so the
 gap is **waived** (tracked, not hidden) until a SWAT+ release and an Editor
 dataset carry the new layout. Separately, a review note
@@ -141,14 +145,14 @@ res_rel.dtl       scen_lu.dtl
 "Supplemental files" below):
 
 ```
-manure_db.frt     manure_om.frt     transplant.plt    puddle.ops
+manure_db.frt     manure_om.frt     transplant.ops    puddle.ops
 salt.slt          pathogens.pth     metals.mtl
 ```
 
 A filename appearing in `file.cio` is **not** proof a file is one of these
 lookup tables, and conversely some lookup tables are read by SWAT+ under a
 **hard-coded filename** that never appears in `file.cio` at all —
-`manure_db.frt`, `manure_om.frt`, `puddle.ops`, and `transplant.plt` are read
+`manure_db.frt`, `manure_om.frt`, `puddle.ops`, and `transplant.ops` are read
 this way (confirmed against `src/manure_db_read.f90`,
 `src/manure_orgmin_read.f90`, `src/mgt_read_puddle.f90`, and
 `src/plant_transplant_read.f90`). They are included here as **supplemental**
@@ -169,7 +173,7 @@ provenance in `internal/metadata/external_sources.json`:
 |---|---|---|---|
 | `manure_db.frt` | direct-read DB; not managed by the editor dataset | yes (swatplus distribution) | available |
 | `manure_om.frt` | direct-read DB; not managed by the editor dataset | yes (swatplus distribution) | available |
-| `transplant.plt` | direct-read DB; not managed by the editor dataset | yes (swatplus distribution) | available |
+| `transplant.ops` | direct-read DB; not managed by the editor dataset (named `transplant.plt` in SWAT+ 62.0.0) | yes (swatplus distribution) | available |
 | `puddle.ops` | direct-read DB; not managed by the editor dataset | yes (swatplus distribution) | available |
 | `salt.slt` | no editor table; confirmed unread by SWAT+ 62 | no (maintainer) | available |
 | `pathogens.pth` | editor table ships **empty**; example/seed values | no (maintainer) | needs_review |

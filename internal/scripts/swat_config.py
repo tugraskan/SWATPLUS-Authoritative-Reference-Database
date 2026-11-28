@@ -95,8 +95,9 @@ EXPECTED_FILES = [
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
     dict(name="snow.sno", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
-    # transplant.plt is a plant database read directly by SWAT+ (hard-coded).
-    dict(name="transplant.plt", category="hru_parameter_database", required=True,
+    # transplant.ops is a plant database read directly by SWAT+ (hard-coded).
+    # SWAT+ 62.0.0 opened "transplant.plt"; swatplus bab83f5 (2026-03-17) renamed it.
+    dict(name="transplant.ops", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=True, origin="supplemental"),
 
     # -- manure databases (direct-read) --
@@ -283,7 +284,7 @@ FILE_SCHEMAS = {
         numeric=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
         text_tail=True,
     ),
-    "transplant.plt": dict(
+    "transplant.ops": dict(
         columns=['NAME', 'LAI_INI', 'BM_INI', 'PHU_ACC_INI',
                  'FR_YRMAT', 'POP'],
         numeric=[1, 2, 3, 4, 5],
