@@ -50,6 +50,11 @@
       "file": "plants.plt",
       "note": "Seven records use plnt_typ 'herb_perennial', a type added on SWAT+ dev. In swat-model/swatplus aa4179fe it is recognized only by pl_dormant.f90 (dormancy start/end) and time_control.f90 (year-end years-to-maturity count); leaf growth, partitioning, root growth, nutrient demand and plant initialization treat it like an annual, and the dormancy branch adds above-ground mass to residue without removing it from the plant. These are source behaviours, not data errors; they are tracked in the user documentation's MODEL_ISSUES.md (tugraskan/SWATPlus-user-documentation, docs dev review) and the type page io-docs/introduction-1/databases/plants.plt/untitled-21.md. Recorded here so the dependency is visible when these records are reviewed.",
       "raised": "2026-11-28"
+    },
+    {
+      "file": "graze.ops",
+      "note": "SWAT+ dev (swat-model/swatplus aa4179fe, mgt_read_grazeops.f90) matches the fert column against manure_db.frt names; an unmatched name leaves manure_id at 0 and pl_graze.f90 applies no manure, with no warning. On dev the dairy, beef and swine records were mapped to the Midwest solid-manure records mw_da_sd, mw_bf_sd and mw_sw_sd (maintainer decision, 2026-11-28; closest available animal match, not a measured fresh-manure composition). The sheep, goat and horse records keep sheep_fr, goat_fr and horse_fr because manure_db.frt has no sheep, goat or horse manure, so on SWAT+ dev they graze without depositing manure until manure records for those animals are added. The descriptions still read '...-Fresh_Manure'. Checked by a run of a gfortran build of aa4179fe (refdata Clayton, one 30-day graz operation): dairy_high gave grzn 0.179 and grzp 0.034 kg/ha in the first year, sheep_high gave 0.",
+      "raised": "2026-11-28"
     }
   ]
 }

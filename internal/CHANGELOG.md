@@ -20,6 +20,10 @@ request.
 * `cal_parms.cal`: `usle_c` and `bank_exp` are renamed to `lmf_mat` and `w_yr`,
   the names SWAT+ dev's `cal_parm_select.f90` accepts. Their limits (0–1 and
   0–0.1) are provisional physical bounds, not calibrated values.
+* `graze.ops`: SWAT+ dev reads the `fert` column as a `manure_db.frt` name. The
+  dairy, beef and swine records now name `mw_da_sd`, `mw_bf_sd` and `mw_sw_sd`;
+  sheep, goat and horse have no manure record and still apply no grazing manure
+  on dev (review note).
 * Review notes added for `lum.dtl` (records `sprinkler_ilm` and `biomass` are
   not in `irr.ops` / `harv.ops`; SWAT+ dev now warns about the irrigation
   ones) and for the `herb_perennial` plants in `plants.plt`.
