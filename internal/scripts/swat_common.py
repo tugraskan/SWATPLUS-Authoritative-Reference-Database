@@ -232,6 +232,12 @@ def is_number(token: str) -> bool:
         return False
 
 
+def is_integer(token: str) -> bool:
+    """True for a token a Fortran list-directed read accepts as an integer."""
+    t = token[1:] if token[:1] in "+-" else token
+    return t.isdigit()
+
+
 # ---------------------------------------------------------------------------
 # Decision-table (.dtl) structural parsing
 # ---------------------------------------------------------------------------

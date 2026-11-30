@@ -77,6 +77,11 @@ EXPECTED_FILES = [
     # -- HRU parameter databases --
     dict(name="plants.plt", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
+    # plants.plt in the 58-column layout SWAT+ dev reads with codes.bsn carbon = 2
+    # (three lignin columns before class). Not read by name: point the plants
+    # slot of file.cio at it (or copy it to plants.plt) for a carbon = 2 run.
+    dict(name="plants_carbon.plt", category="hru_parameter_database", required=False,
+         record_key="name", fmt=FMT_FLAT, direct_read=False, origin="supplemental"),
     dict(name="fertilizer.frt", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
     dict(name="tillage.til", category="hru_parameter_database", required=True,
@@ -250,6 +255,34 @@ FILE_SCHEMAS = {
                  'aeration', 'rsd_cov', 'bio_cov', 'class',
                  'description'],
         numeric=list(range(3, 53)),
+        # days_mat and yrs_mat are Fortran integers (plant_db%days_mat, %mat_yrs)
+        integer=[4, 37],
+        text_tail=True,
+    ),
+    "plants_carbon.plt": dict(
+        # plants.plt with avg_lig_frac, ab_lig_frac, bg_lig_frac inserted as
+        # columns 54-56 (0-based 53-55), the codes.bsn carbon = 2 layout of
+        # swat-model/swatplus dev plant_parm_read.f90 (58 columns).
+        columns=['name', 'plnt_typ', 'gro_trig', 'nfix_co',
+                 'days_mat', 'bm_e', 'harv_idx', 'lai_pot',
+                 'frac_hu1', 'lai_max1', 'frac_hu2', 'lai_max2',
+                 'hu_lai_decl', 'dlai_rate', 'can_ht_max',
+                 'rt_dp_max', 'tmp_opt', 'tmp_base', 'frac_n_yld',
+                 'frac_p_yld', 'frac_n_em', 'frac_n_50',
+                 'frac_n_mat', 'frac_p_em', 'frac_p_50',
+                 'frac_p_mat', 'harv_idx_ws', 'leaf_bm_fr',
+                 'stcon_max', 'vpd', 'frac_stcon', 'ru_vpd',
+                 'co2_hi', 'bm_e_hi', 'plnt_decomp', 'lai_min',
+                 'bm_tree_acc', 'yrs_mat', 'bm_tree_max', 'ext_co',
+                 'leaf_tov_mn', 'leaf_tov_mx', 'bm_dieoff',
+                 'rt_st_beg', 'rt_st_end', 'plnt_pop1', 'frac_lai1',
+                 'plnt_pop2', 'frac_lai2', 'rt_depco',
+                 'aeration', 'rsd_cov', 'bio_cov', 'avg_lig_frac',
+                 'ab_lig_frac', 'bg_lig_frac', 'class',
+                 'description'],
+        numeric=list(range(3, 56)),
+        # days_mat and yrs_mat are Fortran integers (plant_db%days_mat, %mat_yrs)
+        integer=[4, 37],
         text_tail=True,
     ),
     "fertilizer.frt": dict(

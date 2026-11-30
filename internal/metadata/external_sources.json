@@ -91,6 +91,19 @@
       "notes": "Salt input parameters (TDS/EC factor and solubility products) supplied by the maintainer. Not managed by the official SWAT+ Editor dataset and confirmed unread by SWAT+ 62 (see schema_drift_waivers.json).",
       "content_sha256": "f3727b5d79adffc9571013c701a6019bd757867db3bc9ef918add822066f2f7d",
       "date": "2026-08-05"
+    },
+    {
+      "file_name": "plants_carbon.plt",
+      "origin_type": "swatplus_reference_distribution",
+      "source_repository": "swat-model/swatplus",
+      "source_location": "Derived: database_files/plants.plt (dev) plus avg_lig_frac/ab_lig_frac/bg_lig_frac from refdata/Ames_sub1/plants.plt (same values as refdata/Clayton/plants.plt)",
+      "source_ref": "aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715",
+      "reproducible": true,
+      "status": "needs_review",
+      "direct_read": false,
+      "notes": "Built by inserting three lignin columns after bio_cov in plants.plt. 121 plants take the SWAT+ dev refdata values; 144 plants not in refdata take 0.12 for all three, the lig_frac_avg/abg/blg defaults in plant_data_module.f90 and the default in Jeff Arnold's plant_parm_changes.xlsx. Those 144 need curated values. avg_lig_frac is read but not used by SWAT+ dev.",
+      "content_sha256": "030fb290d7854ec7047c5173a980d02a317bb9b929938e4ecffd9e1726b70f6d",
+      "date": "2026-11-30"
     }
   ]
 }

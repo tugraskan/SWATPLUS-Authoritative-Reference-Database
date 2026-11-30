@@ -15,7 +15,8 @@ Checks (spec section 21):
   6  required record names are not blank
   7  record names are unique within a name-keyed file
   8  field counts match where a schema is defined
-  9  numeric fields are numeric where a schema defines them
+  9  numeric fields are numeric where a schema defines them; integer fields
+     (read into Fortran integers) hold whole numbers without a decimal point
   10 filename case matches the manifest
   11 fire.ops present (burn.ops rejected)
   12 canonical pesticide filename (pesticide.pes) enforced
@@ -40,7 +41,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from swat_common import (  # noqa: E402
-    find_merge_markers, is_number, parse_decision_file,
+    find_merge_markers, is_integer, is_number, parse_decision_file,
     parse_name_keyed_table, sha256_file,
 )
 from swat_config import (  # noqa: E402
@@ -267,6 +268,15 @@ def _check_name_keyed(P: Problems, name: str, path: Path, fmt: str) -> None:
                     P.err(name,
                           f"non-numeric value '{rec.fields[idx]}' in column "
                           f"'{cols[idx]}'", record=rec.name, line=rec.line_no)
+            # (9) integer fields: a list-directed Fortran read of '110.00000'
+            # into an integer fails, and SWAT+ dev's plant reader (carbon off)
+            # ignores that failure and keeps defaults for the rest of the line
+            for idx in schema.get("integer", []):
+                if idx < len(rec.fields) and not is_integer(rec.fields[idx]):
+                    P.err(name,
+                          f"non-integer value '{rec.fields[idx]}' in integer column "
+                          f"'{cols[idx]}' (write it without a decimal point)",
+                          record=rec.name, line=rec.line_no)
 
     if not table.records:
         P.warn(name, "no data records parsed")

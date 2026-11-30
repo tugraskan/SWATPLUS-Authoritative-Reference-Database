@@ -33,6 +33,18 @@
       "notes": "Bootstrapped from the official SWAT+ Editor reference dataset (see bootstrap_sources.json). On dev: replaced by Jeff Arnold's 2026-11-04 database in the swatplus 9360565 layout; source files in internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/."
     },
     {
+      "name": "plants_carbon.plt",
+      "category": "hru_parameter_database",
+      "status": "needs_review",
+      "required": false,
+      "canonical_record_key": "name",
+      "source_format": "SWAT+ text database",
+      "direct_read": false,
+      "bootstrap_provenance_key": null,
+      "external_provenance_key": "plants_carbon.plt",
+      "notes": "dev only. plants.plt in the 58-column codes.bsn carbon = 2 layout (avg_lig_frac, ab_lig_frac, bg_lig_frac as columns 54-56). Lignin values for 121 plants come from swat-model/swatplus aa4179fe refdata; the other 144 carry SWAT+'s 0.12 default, hence needs_review. See external_sources.json and internal/docs/sources/2026-11-30_plants_carbon_lignin/."
+    },
+    {
       "name": "fertilizer.frt",
       "category": "hru_parameter_database",
       "status": "available",

@@ -9,14 +9,31 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-11-30 — plants.plt integer columns; plants_carbon.plt
+
+* `plants.plt` (dev): `days_mat` and `yrs_mat` are now written as integers
+  (`110`, not `110.00000`). SWAT+ reads both into Fortran integers, and a
+  list-directed read rejects a decimal point, so every line failed from
+  `days_mat` on. With carbon off, SWAT+ dev ignores that failure, so every
+  plant ran on SWAT+ default parameters without a warning (refdata Clayton,
+  2009 soybean: 0.15 t/ha before, 3.64 t/ha after). `main` has the same
+  formatting; it is not changed here.
+* Validation now checks that integer columns hold whole numbers without a
+  decimal point (`integer` in the file schemas; `days_mat`, `yrs_mat`).
+* New `plants_carbon.plt`: `plants.plt` with `avg_lig_frac`, `ab_lig_frac`,
+  `bg_lig_frac` as columns 54–56, the layout SWAT+ dev needs with
+  `codes.bsn` `carbon = 2`. 121 plants take the swatplus `aa4179fe` refdata
+  values; 144 carry the 0.12 default and need curated values
+  ([sources](docs/sources/2026-11-30_plants_carbon_lignin/README.md)).
+
 ## 2026-11-28 — dev checked against swatplus dev aa4179fe
 
 * `transplant.plt` is now `transplant.ops`, the name SWAT+ has opened since
   swatplus `bab83f5` (2026-03-17); SWAT+ 62.0.0 still opened `transplant.plt`.
   Content is unchanged.
-* Every file SWAT+ reads (all but `salt.slt` and `metals.mtl`) was read without
-  error by a gfortran build of swatplus `aa4179fe` (carbon off, refdata
-  Clayton project with these files swapped in).
+* A gfortran build of swatplus `aa4179fe` ran the refdata Clayton project with
+  every file SWAT+ reads swapped in (all but `salt.slt` and `metals.mtl`). The
+  run completed, but see 2026-11-30: `plants.plt` was not read correctly.
 * `cal_parms.cal`: `usle_c` and `bank_exp` are renamed to `lmf_mat` and `w_yr`,
   the names SWAT+ dev's `cal_parm_select.f90` accepts. Their limits (0–1 and
   0–0.1) are provisional physical bounds, not calibrated values.
