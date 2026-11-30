@@ -9,22 +9,25 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
-## 2026-11-30 — plants.plt integer columns; plants_carbon.plt
+## 2026-11-30 — plants.plt: integer columns and lignin columns
 
-* `plants.plt` (dev): `days_mat` and `yrs_mat` are now written as integers
-  (`110`, not `110.00000`). SWAT+ reads both into Fortran integers, and a
-  list-directed read rejects a decimal point, so every line failed from
-  `days_mat` on. With carbon off, SWAT+ dev ignores that failure, so every
-  plant ran on SWAT+ default parameters without a warning (refdata Clayton,
-  2009 soybean: 0.15 t/ha before, 3.64 t/ha after). `main` has the same
-  formatting; it is not changed here.
+* `days_mat` and `yrs_mat` are now written as integers (`110`, not
+  `110.00000`). SWAT+ reads both into Fortran integers, and a list-directed
+  read rejects a decimal point, so every line failed from `days_mat` on. With
+  carbon off, SWAT+ dev ignores that failure, so every plant ran on SWAT+
+  default parameters without a warning (refdata Clayton, 2009 soybean:
+  0.15 t/ha before, 3.64 t/ha after). `main` has the same formatting; it is
+  not changed here.
+* `avg_lig_frac`, `ab_lig_frac`, `bg_lig_frac` added as columns 54–56, the
+  58-column layout SWAT+ dev needs with `codes.bsn` `carbon = 2`. SWAT+ dev
+  stops on this file with carbon off. 121 plants take the lignin values in
+  swatplus `aa4179fe` `refdata/Ames_sub1/plants.plt` (the same as Clayton);
+  the other 144 carry the 0.12 default from `plant_data_module.f90` and need
+  curated values. Read test with carbon = 2: 2009 soybean 3.63 t/ha.
 * Validation now checks that integer columns hold whole numbers without a
   decimal point (`integer` in the file schemas; `days_mat`, `yrs_mat`).
-* New `plants_carbon.plt`: `plants.plt` with `avg_lig_frac`, `ab_lig_frac`,
-  `bg_lig_frac` as columns 54–56, the layout SWAT+ dev needs with
-  `codes.bsn` `carbon = 2`. 121 plants take the swatplus `aa4179fe` refdata
-  values; 144 carry the 0.12 default and need curated values
-  ([sources](docs/sources/2026-11-30_plants_carbon_lignin/README.md)).
+* The `plants.plt` schema-drift waiver is removed: the 58-column file matches
+  the SWAT+ 62 artifact's column count.
 
 ## 2026-11-28 — dev checked against swatplus dev aa4179fe
 

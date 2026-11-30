@@ -51,6 +51,6 @@ def test_external_provenance_separate_from_bootstrap(repo_root):
     ext_names = {f["file_name"] for f in ext["files"]}
     # the supplemental files (not carried by the official SWAT+ Editor dataset)
     # must NOT appear in the official-dataset provenance
-    assert ext_names == {"manure_db.frt", "manure_om.frt", "transplant.ops", "plants_carbon.plt",
+    assert ext_names == {"manure_db.frt", "manure_om.frt", "transplant.ops",
                          "puddle.ops", "pathogens.pth", "metals.mtl", "salt.slt"}
     assert boot_names.isdisjoint(ext_names)

@@ -45,15 +45,14 @@ modeling group maintaining and re-discovering the same corrections privately.
 * When a SWAT+ release includes those layouts (and the Editor can read them),
   `dev` is merged into `main`.
 
-`dev` was last checked against swatplus dev [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715) (2026-11-18): a gfortran build of that commit ran a project with every file here that SWAT+ reads (all but `salt.slt` and `metals.mtl`), with `carbon` off and with `carbon = 2` (`plants_carbon.plt`), and the reader changes since SWAT+ 62 were compared with these files. With carbon off SWAT+ dev ignores a failed `plants.plt` line read, so a run that completes does not prove `plants.plt` was read; crop yields were compared as well.
+`dev` was last checked against swatplus dev [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715) (2026-11-18): a gfortran build of that commit ran a project with every file here that SWAT+ reads (all but `salt.slt` and `metals.mtl`) and `codes.bsn` `carbon = 2`, which the 58-column `plants.plt` needs, and the reader changes since SWAT+ 62 were compared with these files. Crop yields were checked too, because SWAT+ dev can skip a failed `plants.plt` line read without a message.
 
 Current `dev` differences from `main`:
 
 | File | swatplus commit | Read-tested on | Source files |
 |---|---|---|---|
-| `plants.plt` | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565) (2026-11-10): 55 columns, `class` added, columns 28/50/52/53 renamed. Since 2026-11-30 `days_mat` and `yrs_mat` are written without decimals: SWAT+ reads them as integers, and `110.00000` made every line fail from `days_mat` on, which carbon-off dev ignores (all plants ran on default parameters) | `aa4179fe`, carbon off | [Jeff Arnold, 2026-11-04](internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/README.md): database, parameter spreadsheet, notes |
+| `plants.plt` | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565) (2026-11-10): `class` added, columns 28/50/52/53 renamed. Since 2026-11-30: `avg_lig_frac`, `ab_lig_frac`, `bg_lig_frac` added as columns 54–56, the 58-column layout dev reads with `codes.bsn` `carbon = 2` (dev stops on it with carbon off); lignin for 121 plants from swatplus `aa4179fe` refdata, 0.12 placeholders for 144 that need curated values. `days_mat` and `yrs_mat` are written without decimals: `110.00000` made every line fail from `days_mat` on, which carbon-off dev ignores | `aa4179fe`, carbon = 2 | [Jeff Arnold, 2026-11-04](internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/README.md): database, parameter spreadsheet, notes |
 | `transplant.ops` | [`bab83f5`](https://github.com/swat-model/swatplus/commit/bab83f5) (2026-03-17): SWAT+ opens `transplant.ops` instead of `transplant.plt`; content unchanged | `aa4179fe`, carbon off | — |
-| `plants_carbon.plt` (new) | [`9360565`](https://github.com/swat-model/swatplus/commit/9360565): with `codes.bsn` `carbon = 2`, dev needs `avg_lig_frac`, `ab_lig_frac`, `bg_lig_frac` as columns 54–56, and stops on a 55-column file; with carbon off it stops on a 58-column file, so the carbon layout is a separate file. Name it in the plants slot of `file.cio` for a carbon = 2 run. Lignin for 121 plants from swatplus refdata, 0.12 placeholders for 144 (needs review) | `aa4179fe`, carbon = 2 | [lignin sources](internal/docs/sources/2026-11-30_plants_carbon_lignin/README.md) |
 | `cal_parms.cal` | swatplus dev (between 62.0.0 and [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715)): `cal_parm_select.f90` replaced `usle_c` with `lmf_mat` and `bank_exp` with `w_yr`, so the two rows are renamed. The limits (0–1 for the `lmf_mat` fraction, 0–0.1 channel widths per year for `w_yr`) are provisional; SWAT+ dev currently overwrites `w_yr` with 0.02 before use | `aa4179fe`, carbon off | — |
 | `graze.ops` | swatplus dev (between 62.0.0 and [`aa4179fe`](https://github.com/swat-model/swatplus/commit/aa4179fea9c9fbb9b00efc38e3d4def3b6a3f715)): `mgt_read_grazeops.f90` looks the `fert` name up in `manure_db.frt`, not `fertilizer.frt`. Dairy, beef and swine records now name the Midwest solid-manure records `mw_da_sd`, `mw_bf_sd`, `mw_sw_sd` (the one SWAT+ dev's Clayton example uses for dairy). Sheep, goat and horse records keep `sheep_fr`, `goat_fr`, `horse_fr`, which `manure_db.frt` has no equivalent for, so they add no grazing manure on SWAT+ dev. Descriptions still say Fresh_Manure | `aa4179fe`, carbon off: `dairy_high` adds grazing manure N and P, `sheep_high` adds none | — |
 
@@ -105,14 +104,12 @@ every pull request. That is what catches a file drifting out of step with the
 model that consumes it, rather than discovering it during a run.
 
 Known differences are recorded in `internal/metadata/schema_drift_waivers.json`
-and reported on every run. **The one that matters today:** `plants.plt` has
-the 55-column layout SWAT+ dev reads since its 2026-11-10 update (`leaf_bm_fr`,
-`rt_depco`, `rsd_cov`, `bio_cov` in columns 28, 50, 52, 53 and a `class` column
+and reported on every run. **`plants.plt` on dev** has the 58-column `carbon = 2` layout SWAT+ dev reads since its 2026-11-10 update (`leaf_bm_fr`,
+`rt_depco`, `rsd_cov`, `bio_cov` in columns 28, 50, 52, 53, three lignin columns in 54–56 and a `class` column
 before `description`; the SWAT+ source and the user documentation call these
-`lmf_mat`, `rt_depco`, `ero_rsdfac`, `ero_biofac` and `vclass`). The committed schema artifact is still SWAT+ 62's, and
-SWAT+ Editor v4.0.x still writes and reads the older 54-column layout, so the
-gap is **waived** (tracked, not hidden) until a SWAT+ release and an Editor
-dataset carry the new layout. Separately, a review note
+`lmf_mat`, `rt_depco`, `ero_rsdfac`, `ero_biofac` and `vclass`). Its column count matches the committed SWAT+ 62 schema
+artifact, so it needs no waiver, but SWAT+ Editor v4.0.x still writes and reads the older 54-column layout, and SWAT+ dev
+stops on this file with carbon off. Separately, a review note
 records that `pesticide.pes` carries the editor's uniform `0.01` `pl_uptake`
 migration default rather than curated per-pesticide values.
 
@@ -130,7 +127,7 @@ nothing to share, so they don't belong in a reference-data repository.
 This repository carries only the other kind: **shared, name-keyed lookup
 tables** whose values are reused as-is across projects — a plant named `corn`
 or a tillage operation named `moldboard_plow` means the same thing in every
-watershed. 34 files today:
+watershed. 33 files today:
 
 26 from the official SWAT+ Editor dataset:
 
@@ -144,12 +141,12 @@ tillage.til       urban.urb         flo_con.dtl       lum.dtl
 res_rel.dtl       scen_lu.dtl
 ```
 
-8 supplemental — real SWAT+ inputs the official dataset doesn't carry (see
+7 supplemental — real SWAT+ inputs the official dataset doesn't carry (see
 "Supplemental files" below):
 
 ```
 manure_db.frt     manure_om.frt     transplant.ops    puddle.ops
-salt.slt          pathogens.pth     metals.mtl        plants_carbon.plt
+salt.slt          pathogens.pth     metals.mtl
 ```
 
 A filename appearing in `file.cio` is **not** proof a file is one of these
@@ -167,7 +164,7 @@ column; validation checks that every such reference resolves.
 
 ## Supplemental files (not in the official dataset)
 
-Eight files are **real SWAT+ inputs that the official SWAT+ Editor dataset does
+Seven files are **real SWAT+ inputs that the official SWAT+ Editor dataset does
 not carry**, so they cannot be regenerated from it. They are retained so no data
 is lost, and their provenance is kept **separate** from the official-dataset
 provenance in `internal/metadata/external_sources.json`:
@@ -181,7 +178,6 @@ provenance in `internal/metadata/external_sources.json`:
 | `salt.slt` | no editor table; confirmed unread by SWAT+ 62 | no (maintainer) | available |
 | `pathogens.pth` | editor table ships **empty**; example/seed values | no (maintainer) | needs_review |
 | `metals.mtl` | no editor table; confirmed unread by SWAT+ 62 | no (maintainer) | needs_review (example/seed) |
-| `plants_carbon.plt` | dev only: `plants.plt` in the `carbon = 2` layout; the editor dataset has no lignin columns | yes (swatplus refdata + `plants.plt`) | needs_review (144 placeholder lignin rows) |
 
 **`salt.slt` and `metals.mtl` are confirmed unread by SWAT+ 62.** Both filenames
 are declared in `input_file_module.f90` but referenced nowhere else in the
