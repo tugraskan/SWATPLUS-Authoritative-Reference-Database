@@ -1,0 +1,266 @@
+plant,avg_lig_frac,ab_lig_frac,bg_lig_frac,method,confidence,basis
+agrc,0.18210,0.17500,0.23000,analog,medium,analog: wwht (SWAT+ refdata)
+agrl,0.11180,0.10000,0.23000,analog,medium,analog: corn (SWAT+ refdata)
+agrr,0.11180,0.10000,0.23000,analog,medium,analog: corn (SWAT+ refdata)
+alfa,0.12140,0.09000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+almd,0.18800,0.17000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+appl,0.19300,0.18500,0.22500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+aspn,0.17680,0.16290,0.26000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Populus tremuloides, n=15; bg: popl (SWAT+ refdata)"
+aspr,0.10500,0.10500,0.10500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+bana,0.10410,0.09500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+barl,0.13740,0.12500,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+barl100,0.13740,0.12500,0.23000,inherit,high,same plant: barl (SWAT+ refdata)
+barl105,0.13740,0.12500,0.23000,inherit,high,same plant: barl (SWAT+ refdata)
+barn,0.22540,0.11000,0.26000,analog,low,analog: rnge (SWAT+ refdata)
+bbls,0.21740,0.17000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+berm,0.13220,0.08000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+blue,0.28560,0.21190,0.31500,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Vaccinium, n=17; bg: rngb (SWAT+ refdata)"
+blug,0.11700,0.08000,0.18000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+broc,0.10560,0.10000,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+brom,0.12680,0.09500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+bros,0.14930,0.11000,0.22000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+bsvg,0.22540,0.11000,0.26000,analog,low,analog: rnge (SWAT+ refdata)
+cabg,0.08910,0.08500,0.13000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cana,0.11900,0.10500,0.21000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cang,0.15000,0.12500,0.20000,analog,medium,analog: fesc (SWAT+ refdata)
+canp,0.14670,0.13000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cant,0.10630,0.09000,0.22000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cash,0.23630,0.21500,0.30000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cass,0.16750,0.15000,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cauf,0.09600,0.09000,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cedr,0.28540,0.26670,0.35000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Thuja, Calocedrus, Cedrus, Juniperus virginiana, n=9; bg: frse (SWAT+ refdata)"
+celr,0.07020,0.06500,0.13000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cher,0.12500,0.10000,0.22500,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Prunus, n=11; bg: appl (SWAT+ refdata)"
+clva,0.11790,0.08500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+clvr,0.09830,0.06500,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+clvs,0.15910,0.15000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cngr,0.11700,0.08000,0.18000,analog,low,analog: blug (SWAT+ refdata)
+cocb,0.13850,0.13000,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+coco,0.24690,0.23500,0.33000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+coct,0.19660,0.17500,0.30000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+coff,0.17200,0.15000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+colg,0.08910,0.08500,0.13000,analog,medium,analog: cabg (SWAT+ refdata)
+corn,0.11180,0.10000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+corn100,0.11180,0.10000,0.23000,inherit,high,same plant: corn (SWAT+ refdata)
+corn110,0.11180,0.10000,0.23000,inherit,high,same plant: corn (SWAT+ refdata)
+corn120,0.11180,0.10000,0.23000,inherit,high,same plant: corn (SWAT+ refdata)
+corn50,0.11180,0.10000,0.23000,inherit,high,same plant: corn (SWAT+ refdata)
+corn90,0.11180,0.10000,0.23000,inherit,high,same plant: corn (SWAT+ refdata)
+cotp,0.20320,0.18500,0.28500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cotp135,0.20320,0.18500,0.28500,inherit,high,same plant: cotp (SWAT+ refdata)
+cotp145,0.20320,0.18500,0.28500,inherit,high,same plant: cotp (SWAT+ refdata)
+cotp155,0.20320,0.18500,0.28500,inherit,high,same plant: cotp (SWAT+ refdata)
+cotp180,0.20320,0.18500,0.28500,inherit,high,same plant: cotp (SWAT+ refdata)
+cots,0.19410,0.17500,0.28000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cots135,0.19410,0.17500,0.28000,inherit,high,same plant: cots (SWAT+ refdata)
+cots145,0.19410,0.17500,0.28000,inherit,high,same plant: cots (SWAT+ refdata)
+cots155,0.19410,0.17500,0.28000,inherit,high,same plant: cots (SWAT+ refdata)
+cots180,0.19410,0.17500,0.28000,inherit,high,same plant: cots (SWAT+ refdata)
+covc,0.09830,0.06500,0.17500,analog,medium,analog: clvr (SWAT+ refdata)
+covr,0.17560,0.16500,0.26000,analog,medium,analog: rye (SWAT+ refdata)
+covw,0.18210,0.17500,0.23000,analog,medium,analog: wwht (SWAT+ refdata)
+crdy,0.12840,0.09250,0.23250,analog,medium,analog: corn+past (SWAT+ refdata)
+crgr,0.16860,0.10500,0.24500,analog,low,analog: corn+rnge (SWAT+ refdata)
+crir,0.12840,0.09250,0.23250,analog,medium,analog: corn+past (SWAT+ refdata)
+crrt,0.11250,0.07500,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+crwo,0.18950,0.18000,0.25750,analog,low,analog: corn+frsd (SWAT+ refdata)
+csil,0.05720,0.03750,0.21500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+csil100,0.05720,0.03750,0.21500,inherit,high,same plant: csil (SWAT+ refdata)
+csil110,0.05720,0.03750,0.21500,inherit,high,same plant: csil (SWAT+ refdata)
+csil120,0.05720,0.03750,0.21500,inherit,high,same plant: csil (SWAT+ refdata)
+csil90,0.05720,0.03750,0.21500,inherit,high,same plant: csil (SWAT+ refdata)
+cucm,0.09000,0.08000,0.18000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cwgr,0.17000,0.12000,0.22000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+cwps,0.08960,0.07500,0.17000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+dryb,0.08920,0.07500,0.16000,analog,medium,analog: ptbn (SWAT+ refdata)
+dwht,0.15330,0.14000,0.24000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+dwht110,0.15330,0.14000,0.24000,inherit,high,same plant: dwht (SWAT+ refdata)
+dwht120,0.15330,0.14000,0.24000,inherit,high,same plant: dwht (SWAT+ refdata)
+egam,0.23750,0.19000,0.28500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+eggp,0.13860,0.12500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+euca,0.24540,0.23000,0.33000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+fesc,0.15000,0.12500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+flax,0.18290,0.17500,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+fodb,0.26710,0.26000,0.28500,analog,medium,analog: frsd (SWAT+ refdata)
+fodn,0.28820,0.27030,0.35000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Larix, n=26; bg: frse (SWAT+ refdata)"
+foeb,0.24540,0.23000,0.33000,analog,low,analog: euca (SWAT+ refdata)
+foen,0.36940,0.37500,0.35000,analog,medium,analog: frse (SWAT+ refdata)
+fomi,0.31750,0.31750,0.31750,analog,medium,analog: frst (SWAT+ refdata)
+fpea,0.10170,0.08500,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+frsd,0.26710,0.26000,0.28500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+frsd_suhf,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_sums,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_sust,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_tecf,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_tems,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_teof,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frsd_test,0.26710,0.26000,0.28500,inherit,high,same plant: frsd (SWAT+ refdata)
+frse,0.36940,0.37500,0.35000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+frse_sudrf,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_suds,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_suhf,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_sums,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_sust,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_tecf,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_teds,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_tems,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_teof,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frse_test,0.36940,0.37500,0.35000,inherit,high,same plant: frse (SWAT+ refdata)
+frst,0.31750,0.31750,0.31750,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+frst_suhf,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_sums,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_sust,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_tecf,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_tems,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_teof,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+frst_test,0.31750,0.31750,0.31750,inherit,high,same plant: frst (SWAT+ refdata)
+gpea,0.08070,0.07000,0.15000,analog,medium,analog: peas (SWAT+ refdata)
+grap,0.25070,0.21000,0.32000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+grar,0.27000,0.16000,0.32500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+gras,0.22540,0.11000,0.26000,analog,medium,analog: rnge (SWAT+ refdata)
+grsg,0.15560,0.15000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+grsg100,0.15560,0.15000,0.20000,inherit,high,same plant: grsg (SWAT+ refdata)
+grsg105,0.15560,0.15000,0.20000,inherit,high,same plant: grsg (SWAT+ refdata)
+grsg110,0.15560,0.15000,0.20000,inherit,high,same plant: grsg (SWAT+ refdata)
+grsg95,0.15560,0.15000,0.20000,inherit,high,same plant: grsg (SWAT+ refdata)
+hay,0.14000,0.11000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+hmel,0.16000,0.15000,0.22500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+indn,0.22740,0.18000,0.27000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+jhgr,0.17910,0.14000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+kale,0.08910,0.08500,0.13000,analog,medium,analog: cabg (SWAT+ refdata)
+lbls,0.24290,0.19000,0.28000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+ldgp,0.36350,0.36350,0.35000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Pinus contorta, n=24; bg: pine (SWAT+ refdata)"
+lent,0.13330,0.12500,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+lett,0.08980,0.08500,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+lima,0.10830,0.09000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+mapl,0.22050,0.20500,0.29000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+mesq,0.29060,0.22000,0.34000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+migs,0.25230,0.15000,0.28750,analog,low,analog: rnge+rngb (SWAT+ refdata)
+mint,0.15500,0.12500,0.21500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+mixc,0.11180,0.10000,0.23000,analog,medium,analog: corn (SWAT+ refdata)
+mung,0.08000,0.07000,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+oak,0.27720,0.26500,0.32000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+oats,0.17750,0.17000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+oats110,0.17750,0.17000,0.23000,inherit,high,same plant: oats (SWAT+ refdata)
+oats120,0.17750,0.17000,0.23000,inherit,high,same plant: oats (SWAT+ refdata)
+oilp,0.20220,0.19000,0.30000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+oliv,0.22500,0.20000,0.30000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+onio,0.09000,0.03000,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+oran,0.18060,0.15500,0.27000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+orcd,0.20640,0.18580,0.27830,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+papa,0.10270,0.09000,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+part,0.15640,0.14000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+past,0.14500,0.08500,0.23500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pear,0.19300,0.18500,0.22500,analog,medium,analog: appl (SWAT+ refdata); Peng et al. 2022 has only n=3 for Pyrus
+peas,0.08070,0.07000,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pepp,0.19900,0.20500,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pepr,0.19900,0.20500,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pine,0.35000,0.35000,0.35000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pinp,0.12500,0.11500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+plan,0.11770,0.10500,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pmil,0.15670,0.15000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pmil100,0.15670,0.15000,0.20000,inherit,high,same plant: pmil (SWAT+ refdata)
+pmil105,0.15670,0.15000,0.20000,inherit,high,same plant: pmil (SWAT+ refdata)
+pmil110,0.15670,0.15000,0.20000,inherit,high,same plant: pmil (SWAT+ refdata)
+pmil95,0.15670,0.15000,0.20000,inherit,high,same plant: pmil (SWAT+ refdata)
+pnut,0.08800,0.06000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+popl,0.18290,0.17000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+popy,0.12490,0.11250,0.18880,analog,low,analog: toma+eggp+tobc+cucm (SWAT+ refdata)
+pota,0.13250,0.09000,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+ptbn,0.08920,0.07500,0.16000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+pump,0.11210,0.10000,0.21370,analog,medium,analog: cant+hmel+wmel+cucm (SWAT+ refdata)
+radi,0.12000,0.05500,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rasp,0.26060,0.12460,0.31500,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Rubus, n=6; bg: rngb (SWAT+ refdata)"
+rice,0.13210,0.12500,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rice120,0.13210,0.12500,0.18500,inherit,high,same plant: rice (SWAT+ refdata)
+rice140,0.13210,0.12500,0.18500,inherit,high,same plant: rice (SWAT+ refdata)
+rice160,0.13210,0.12500,0.18500,inherit,high,same plant: rice (SWAT+ refdata)
+rice180,0.13210,0.12500,0.18500,inherit,high,same plant: rice (SWAT+ refdata)
+rngb,0.27930,0.19000,0.31500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rngb_sudrf,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_suds,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_suhf,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_sums,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_sust,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_tecf,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_teds,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_tems,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_teof,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rngb_test,0.27930,0.19000,0.31500,inherit,high,same plant: rngb (SWAT+ refdata)
+rnge,0.22540,0.11000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rnge_sudrf,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_suds,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_suhf,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_sums,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_sust,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_tecf,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_teds,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_tems,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_teof,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rnge_test,0.22540,0.11000,0.26000,inherit,high,same plant: rnge (SWAT+ refdata)
+rubr,0.23810,0.22500,0.31000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rye,0.17560,0.16500,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+rye90,0.17560,0.16500,0.26000,inherit,high,same plant: rye (SWAT+ refdata)
+ryea,0.22710,0.18000,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+ryeg,0.09890,0.09000,0.17000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+ryer,0.19000,0.11000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sava,0.24620,0.18500,0.27250,analog,low,analog: rnge+frsd (SWAT+ refdata)
+scrn,0.06830,0.04500,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sept,0.11700,0.08000,0.18000,analog,medium,analog: blug (SWAT+ refdata)
+sesb,0.15500,0.15000,0.18500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sgbt,0.09250,0.03500,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sghy,0.15560,0.15000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+shrb,0.27930,0.19000,0.31500,analog,medium,analog: rngb (SWAT+ refdata)
+side,0.20560,0.15000,0.25000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+snpb,0.08230,0.07000,0.15000,analog,medium,analog: grbn (SWAT+ refdata)
+soyb,0.11430,0.10000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+soyb100,0.11430,0.10000,0.20000,inherit,high,same plant: soyb (SWAT+ refdata)
+soyb105,0.11430,0.10000,0.20000,inherit,high,same plant: soyb (SWAT+ refdata)
+soyb110,0.11430,0.10000,0.20000,inherit,high,same plant: soyb (SWAT+ refdata)
+soyb115,0.11430,0.10000,0.20000,inherit,high,same plant: soyb (SWAT+ refdata)
+soyb120,0.11430,0.10000,0.20000,inherit,high,same plant: soyb (SWAT+ refdata)
+spas,0.14000,0.09000,0.24000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+spin,0.03290,0.02000,0.11000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+spot,0.12000,0.07000,0.17000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+squa,0.11210,0.10000,0.21370,analog,medium,analog: cant+hmel+wmel+cucm (SWAT+ refdata)
+strw,0.08500,0.06000,0.16000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sugc,0.20220,0.19500,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sunf,0.22950,0.22500,0.25000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+sunf100,0.22950,0.22500,0.25000,inherit,high,same plant: sunf (SWAT+ refdata)
+sunf110,0.22950,0.22500,0.25000,inherit,high,same plant: sunf (SWAT+ refdata)
+sunf90,0.22950,0.22500,0.25000,inherit,high,same plant: sunf (SWAT+ refdata)
+swch,0.20780,0.16000,0.27000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+swgr,0.15000,0.13000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+swht,0.16470,0.15500,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+swht110,0.16470,0.15500,0.23000,inherit,high,same plant: swht (SWAT+ refdata)
+swht120,0.16470,0.15500,0.23000,inherit,high,same plant: swht (SWAT+ refdata)
+swrn,0.27930,0.19000,0.31500,analog,low,analog: rngb (SWAT+ refdata)
+teff,0.07560,0.06500,0.15000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+timo,0.12500,0.10000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+tobc,0.13600,0.12000,0.20000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+toma,0.13500,0.12500,0.17500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+trit,0.16350,0.15500,0.24000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+tubg,0.25780,0.17040,0.28750,peng+analog,low,mean of tuwo (tundra shrubs) and tuhb (tundra graminoids)
+tuhb,0.22850,0.12360,0.26000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, tundra graminoids (Eriophorum, Carex bigelowii/aquatilis/rotundata), n=10; bg: rnge (SWAT+ refdata)"
+tumi,0.25780,0.17040,0.28750,peng+analog,medium,mean of tuwo (tundra shrubs) and tuhb (tundra graminoids)
+tuwo,0.28710,0.21720,0.31500,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, tundra dwarf shrubs (Betula nana, arctic Salix, Dryas, Vaccinium, Empetrum, Cassiope, Ledum), n=30; bg: rngb (SWAT+ refdata)"
+urbn_cool,0.11700,0.08000,0.18000,analog,medium,analog: blug (SWAT+ refdata)
+urbn_warm,0.13220,0.08000,0.20000,analog,medium,analog: berm (SWAT+ refdata)
+waln,0.21780,0.19000,0.31500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wbar,0.15160,0.14000,0.25000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wehb,0.21310,0.13500,0.26000,analog,medium,analog: wetn (SWAT+ refdata)
+wetf,0.23500,0.19000,0.32500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wetl,0.21750,0.15000,0.28500,analog,medium,analog: wetm (SWAT+ refdata)
+wetm,0.21750,0.15000,0.28500,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wetn,0.21310,0.13500,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wetw,0.21310,0.13500,0.26000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wewo,0.23500,0.19000,0.32500,analog,medium,analog: wetf (SWAT+ refdata)
+will,0.20980,0.17500,0.29000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wmel,0.09200,0.08000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wpas,0.15500,0.08000,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wspr,0.31480,0.30460,0.35000,peng+analog,medium-high,"abg: Peng et al. 2022 leaf-litter median, Picea glauca, n=9; bg: frse (SWAT+ refdata)"
+wwgr,0.20560,0.15000,0.25000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wwht,0.18210,0.17500,0.23000,refdata,as SWAT+ refdata,"swat-model/swatplus aa4179fe refdata/Ames_sub1/plants.plt (same as Clayton); added by fgeter 2026-02 (46524cb, 5e0b0b1), no source cited"
+wwht150,0.18210,0.17500,0.23000,inherit,high,same plant: wwht (SWAT+ refdata)
+wwht160,0.18210,0.17500,0.23000,inherit,high,same plant: wwht (SWAT+ refdata)
+wwht170,0.18210,0.17500,0.23000,inherit,high,same plant: wwht (SWAT+ refdata)

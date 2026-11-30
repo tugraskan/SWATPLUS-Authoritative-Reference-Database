@@ -21,9 +21,11 @@ request.
 * `avg_lig_frac`, `ab_lig_frac`, `bg_lig_frac` added as columns 54–56, the
   58-column layout SWAT+ dev needs with `codes.bsn` `carbon = 2`. SWAT+ dev
   stops on this file with carbon off. 121 plants take the lignin values in
-  swatplus `aa4179fe` `refdata/Ames_sub1/plants.plt` (the same as Clayton);
-  the other 144 carry the 0.12 default from `plant_data_module.f90` and need
-  curated values. Read test with carbon = 2: 2009 soybean 3.63 t/ha.
+  swatplus `aa4179fe` `refdata/Ames_sub1/plants.plt` (the same as Clayton).
+  Of the other 144, 93 inherit their parent plant's values, 12 take the
+  above-ground value from Peng et al. (2022, Frontiers in Plant Science
+  13:926941) leaf-litter medians, and 39 use an analog plant; 11 are low
+  confidence. Basis per plant: `docs/sources/2026-11-30_plants_lignin/`. Read test with carbon = 2: 2009 soybean 3.63 t/ha.
 * Validation now checks that integer columns hold whole numbers without a
   decimal point (`integer` in the file schemas; `days_mat`, `yrs_mat`).
 * The `plants.plt` schema-drift waiver is removed: the 58-column file matches
