@@ -9,6 +9,47 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-11-30 — plants.plt: integer columns and lignin columns
+
+* `days_mat` and `yrs_mat` are now written as integers (`110`, not
+  `110.00000`). SWAT+ reads both into Fortran integers, and a list-directed
+  read rejects a decimal point, so every line failed from `days_mat` on. With
+  carbon off, SWAT+ dev ignores that failure, so every plant ran on SWAT+
+  default parameters without a warning (refdata Clayton, 2009 soybean:
+  0.15 t/ha before, 3.64 t/ha after). `main` has the same formatting; it is
+  not changed here.
+* `avg_lig_frac`, `ab_lig_frac`, `bg_lig_frac` added as columns 54–56, the
+  58-column layout SWAT+ dev needs with `codes.bsn` `carbon = 2`. SWAT+ dev
+  stops on this file with carbon off. 121 plants take the lignin values in
+  swatplus `aa4179fe` `refdata/Ames_sub1/plants.plt` (the same as Clayton).
+  Of the other 144, 93 inherit their parent plant's values, 12 take the
+  above-ground value from Peng et al. (2022, Frontiers in Plant Science
+  13:926941) leaf-litter medians, and 39 use an analog plant; 11 are low
+  confidence. Basis per plant: `docs/sources/2026-11-30_plants_lignin/`. Read test with carbon = 2: 2009 soybean 3.63 t/ha.
+* Validation now checks that integer columns hold whole numbers without a
+  decimal point (`integer` in the file schemas; `days_mat`, `yrs_mat`).
+* The `plants.plt` schema-drift waiver is removed: the 58-column file matches
+  the SWAT+ 62 artifact's column count.
+
+## 2026-11-28 — dev checked against swatplus dev aa4179fe
+
+* `transplant.plt` is now `transplant.ops`, the name SWAT+ has opened since
+  swatplus `bab83f5` (2026-03-17); SWAT+ 62.0.0 still opened `transplant.plt`.
+  Content is unchanged.
+* A gfortran build of swatplus `aa4179fe` ran the refdata Clayton project with
+  every file SWAT+ reads swapped in (all but `salt.slt` and `metals.mtl`). The
+  run completed, but see 2026-11-30: `plants.plt` was not read correctly.
+* `cal_parms.cal`: `usle_c` and `bank_exp` are renamed to `lmf_mat` and `w_yr`,
+  the names SWAT+ dev's `cal_parm_select.f90` accepts. Their limits (0–1 and
+  0–0.1) are provisional physical bounds, not calibrated values.
+* `graze.ops`: SWAT+ dev reads the `fert` column as a `manure_db.frt` name. The
+  dairy, beef and swine records now name `mw_da_sd`, `mw_bf_sd` and `mw_sw_sd`;
+  sheep, goat and horse have no manure record and still apply no grazing manure
+  on dev (review note).
+* Review notes added for `lum.dtl` (records `sprinkler_ilm` and `biomass` are
+  not in `irr.ops` / `harv.ops`; SWAT+ dev now warns about the irrigation
+  ones) and for the `herb_perennial` plants in `plants.plt`.
+
 ## 2026-11-13 — plants.plt moves to the SWAT+ dev 55-column layout
 
 * `plants.plt` now holds Jeff Arnold's updated plant database (email

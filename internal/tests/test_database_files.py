@@ -99,3 +99,19 @@ def test_real_repo_validates_clean(repo_root):
     # import immediately after it runs, not an ongoing invariant of the repo.
     P = vdb.validate(repo_root, verify_bootstrap_checksums=False)
     assert P.errors == [], "unexpected errors:\n" + "\n".join(P.errors)
+
+
+def test_decimal_in_integer_column_flagged(tmp_path):
+    # days_mat is a Fortran integer: '110.00000' fails a list-directed read
+    from swat_config import FILE_SCHEMAS
+    cols = FILE_SCHEMAS["plants.plt"]["columns"]
+    row = ["corn", "warm_annual", "temp_gro"] + ["0"] * 53 + ["row_crop", "corn"]
+    row[4] = "110.00000"
+    text = "plants.plt: x\n" + "  ".join(cols) + "\n" + "  ".join(row) + "\n"
+    entry = dict(name="plants.plt", category="hru_parameter_database",
+                 status="available", required=True, canonical_record_key="name",
+                 source_format="SWAT+ text database", direct_read=False,
+                 bootstrap_provenance_key=None, external_provenance_key=None)
+    _min_repo(tmp_path, [entry], {"plants.plt": text})
+    P = vdb.validate(str(tmp_path))
+    assert any("non-integer value '110.00000'" in e and "days_mat" in e for e in P.errors)

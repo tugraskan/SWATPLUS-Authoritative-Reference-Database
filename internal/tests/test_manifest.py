@@ -49,6 +49,6 @@ def test_no_sqlite_committed(repo_root):
 def test_direct_read_files_present_and_flagged(repo_root):
     m = _manifest(repo_root)
     by = {f["name"]: f for f in m["files"]}
-    for name in ("manure_db.frt", "manure_om.frt", "puddle.ops", "transplant.plt"):
+    for name in ("manure_db.frt", "manure_om.frt", "puddle.ops", "transplant.ops"):
         assert by[name]["direct_read"] is True
         assert by[name]["status"] == "available"

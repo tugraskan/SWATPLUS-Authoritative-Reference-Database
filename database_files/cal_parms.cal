@@ -216,9 +216,9 @@ aquifer_exdp                   gwf       0.00000       4.00000                 m
 stream_K                   gwf_riv       0.00000       0.01000             m/day  
 stream_thk                 gwf_riv       0.01000       2.00000                 m  
 stream_bed                 gwf_sgl       0.00000      20.00000                 m  
-bank_exp                       rte       1.50000       6.00000              null  
+w_yr                           rte       0.00000       0.10000              null  
 mumax                          swq       1.00000       3.00000             1/day  
 res_d50                        res       0.10000    1000.00000                um  
 rsd_covco                      bsn       0.00100       1.25000              null  
-usle_c                         plt       0.00100       1.95000              null  
+lmf_mat                        plt       0.00000       1.00000              null  
 vcr_coef                       rte       0.50000       2.00000              null  

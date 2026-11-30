@@ -28,7 +28,7 @@
       "date": "2026-08-05"
     },
     {
-      "file_name": "transplant.plt",
+      "file_name": "transplant.ops",
       "origin_type": "swatplus_reference_distribution",
       "source_repository": "swat-model/swatplus",
       "source_location": "SWAT+ reference distribution (direct-read database)",
@@ -36,7 +36,7 @@
       "reproducible": true,
       "status": "available",
       "direct_read": true,
-      "notes": "Transplant plant database, read directly by SWAT+ (hard-coded filename). Not present in the official SWAT+ Editor dataset.",
+      "notes": "Transplant plant database, read directly by SWAT+ (hard-coded filename). Not present in the official SWAT+ Editor dataset. SWAT+ 62.0.0 opened transplant.plt; swat-model/swatplus bab83f5 (2026-03-17) changed the filename to transplant.ops, which SWAT+ dev reads. Content unchanged by the rename.",
       "content_sha256": "e6c92d7d790a12a22ccf5a6493959c2c2a58ebc6b4d485a165f78a18e6a340e7",
       "date": "2026-08-05"
     },

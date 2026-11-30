@@ -95,8 +95,9 @@ EXPECTED_FILES = [
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
     dict(name="snow.sno", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=False, origin="official"),
-    # transplant.plt is a plant database read directly by SWAT+ (hard-coded).
-    dict(name="transplant.plt", category="hru_parameter_database", required=True,
+    # transplant.ops is a plant database read directly by SWAT+ (hard-coded).
+    # SWAT+ 62.0.0 opened "transplant.plt"; swatplus bab83f5 (2026-03-17) renamed it.
+    dict(name="transplant.ops", category="hru_parameter_database", required=True,
          record_key="name", fmt=FMT_FLAT, direct_read=True, origin="supplemental"),
 
     # -- manure databases (direct-read) --
@@ -223,15 +224,13 @@ FILE_SCHEMAS = {
 
     # ---- derived from the committed header rows (see CONTRIBUTING) ----
     "plants.plt": dict(
-        # Layout read by swat-model/swatplus dev since 9360565 ("11/10
-        # updates", 2026-11-10; not in a release yet): 52 numeric parameters,
-        # a text 'class' and a free-text 'description' (55 columns, the
-        # carbon-off layout of plant_parm_read.f90). Four columns kept their
-        # position but changed meaning: 28 usle_c_min -> leaf_bm_fr (lmf_mat),
-        # 50 frac_sw_gro -> rt_depco, 52 rsd_pctcov -> rsd_cov (ero_rsdfac),
-        # 53 rsd_covfac -> bio_cov (ero_biofac). 'class' is plant_db%vclass.
-        # SWAT+ Editor v4.0.x still writes the older 54-column layout; dev
-        # reads that with CLASS = none and defaults for the four columns.
+        # codes.bsn carbon = 2 layout read by swat-model/swatplus dev
+        # plant_parm_read.f90 (9360565 and later; 58 columns): 52 numeric
+        # parameters with avg_lig_frac, ab_lig_frac, bg_lig_frac inserted as
+        # columns 54-56 (0-based 53-55), then a text class and description.
+        # Columns 28, 50, 52, 53 are leaf_bm_fr (lmf_mat), rt_depco, rsd_cov
+        # (ero_rsdfac), bio_cov (ero_biofac). SWAT+ dev stops on this file
+        # with carbon off (a number in column 54).
         columns=['name', 'plnt_typ', 'gro_trig', 'nfix_co',
                  'days_mat', 'bm_e', 'harv_idx', 'lai_pot',
                  'frac_hu1', 'lai_max1', 'frac_hu2', 'lai_max2',
@@ -246,9 +245,12 @@ FILE_SCHEMAS = {
                  'leaf_tov_mn', 'leaf_tov_mx', 'bm_dieoff',
                  'rt_st_beg', 'rt_st_end', 'plnt_pop1', 'frac_lai1',
                  'plnt_pop2', 'frac_lai2', 'rt_depco',
-                 'aeration', 'rsd_cov', 'bio_cov', 'class',
+                 'aeration', 'rsd_cov', 'bio_cov', 'avg_lig_frac',
+                 'ab_lig_frac', 'bg_lig_frac', 'class',
                  'description'],
-        numeric=list(range(3, 53)),
+        numeric=list(range(3, 56)),
+        # days_mat and yrs_mat are Fortran integers (plant_db%days_mat, %mat_yrs)
+        integer=[4, 37],
         text_tail=True,
     ),
     "fertilizer.frt": dict(
@@ -283,7 +285,7 @@ FILE_SCHEMAS = {
         numeric=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
         text_tail=True,
     ),
-    "transplant.plt": dict(
+    "transplant.ops": dict(
         columns=['NAME', 'LAI_INI', 'BM_INI', 'PHU_ACC_INI',
                  'FR_YRMAT', 'POP'],
         numeric=[1, 2, 3, 4, 5],

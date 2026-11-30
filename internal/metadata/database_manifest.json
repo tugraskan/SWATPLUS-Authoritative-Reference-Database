@@ -30,7 +30,7 @@
       "direct_read": false,
       "bootstrap_provenance_key": "plants.plt",
       "external_provenance_key": null,
-      "notes": "Bootstrapped from the official SWAT+ Editor reference dataset (see bootstrap_sources.json). On dev: replaced by Jeff Arnold's 2026-11-04 database in the swatplus 9360565 layout; source files in internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/."
+      "notes": "Bootstrapped from the official SWAT+ Editor reference dataset (see bootstrap_sources.json). On dev: Jeff Arnold's 2026-11-04 database in the swatplus 9360565 layout (source files in internal/docs/sources/2026-11-04_plants_plt_jeff_arnold/), with avg_lig_frac, ab_lig_frac, bg_lig_frac added as columns 54-56 (codes.bsn carbon = 2 layout, 58 columns). Lignin values: 121 plants from swat-model/swatplus aa4179fe refdata; 93 inherited from their parent plant; 12 with above-ground values from Peng et al. 2022 (Frontiers in Plant Science 13:926941); 39 from analog plants. Basis per plant in internal/docs/sources/2026-11-30_plants_lignin/lignin_basis.csv. days_mat and yrs_mat are written as integers."
     },
     {
       "name": "fertilizer.frt",
@@ -141,7 +141,7 @@
       "notes": "Regenerated from the official SWAT+ Editor reference dataset; see bootstrap_sources.json."
     },
     {
-      "name": "transplant.plt",
+      "name": "transplant.ops",
       "category": "hru_parameter_database",
       "status": "available",
       "required": true,
@@ -149,7 +149,7 @@
       "source_format": "SWAT+ text database",
       "direct_read": true,
       "bootstrap_provenance_key": null,
-      "external_provenance_key": "transplant.plt",
+      "external_provenance_key": "transplant.ops",
       "notes": "Supplemental file not carried by the official SWAT+ Editor dataset. See external_sources.json."
     },
     {
