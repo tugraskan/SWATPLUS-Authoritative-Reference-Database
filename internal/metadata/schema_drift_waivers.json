@@ -4,7 +4,7 @@
   "review_notes": [
     {
       "file": "pesticide.pes",
-      "note": "The official reference dataset populates pl_uptake for all 233 pesticides with the SWAT+ Editor's uniform migration default of 0.01, not scientifically determined per-pesticide values. The structural drift is resolved -- arity, column order (pl_uptake before description), and types now match SWAT+ 62's pesticide_db (pesticide_data_module.f90). schema_sync.py checks structure, not whether a value is a real measurement, so the placeholder nature of the 0.01 values cannot be caught automatically; it is recorded here so it stays visible until the SWAT+ team publishes real per-pesticide plant-uptake factors. This is the official dataset's own value, so the manifest marks pesticide.pes 'available' rather than needs_review.",
+      "note": "The official dataset uses 0.01 as a uniform placeholder for pl_uptake. The SWAT+ release candidate c32bcd39 adds harvest_sink and resistance_n before the description. Both are set to the model defaults of 1.0 for all 233 records, preserving the existing uptake-as-sink behavior and full field-capacity weighting. These entries are defaults and do not represent measurements.",
       "raised": "2026-08-05"
     },
     {
