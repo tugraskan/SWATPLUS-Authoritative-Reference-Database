@@ -66,7 +66,7 @@
       "direct_read": false,
       "bootstrap_provenance_key": "pesticide.pes",
       "external_provenance_key": null,
-      "notes": "Regenerated from the official SWAT+ Editor reference dataset; see bootstrap_sources.json."
+      "notes": "Bootstrapped from the official Editor dataset. Added the SWAT+ release candidate c32bcd39 model defaults for harvest_sink and resistance_n."
     },
     {
       "name": "pathogens.pth",
