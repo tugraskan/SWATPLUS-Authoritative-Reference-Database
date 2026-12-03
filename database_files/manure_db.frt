@@ -112,3 +112,6 @@ sw_sw_lq_  sw_sw_lq     null   null   null   null   null      Southwest_Swine_Li
 sw_sw_sl_  sw_sw_sl     null   null   null   null   null      Southwest_Swine_Slurry_Salt
 sw_sw_ss_  sw_sw_ss     null   null   null   null   null      Southwest_Swine_Semi-solid_Salt
 sw_sw_sd_  sw_sw_sd     null   null   null   null   null      Southwest_Swine_Solid_Salt
+us_sh_sd   us_sh_sd     null   null   null   null   null      US_Sheep_Solid
+us_gt_sd   us_gt_sd     null   null   null   null   null      US_Goat_Solid
+us_hr_sd   us_hr_sd     null   null   null   null   null      US_Horse_Solid
