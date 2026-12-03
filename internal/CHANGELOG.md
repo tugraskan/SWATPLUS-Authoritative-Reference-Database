@@ -9,6 +9,28 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-12-03 — manure records for sheep, goat and horse grazing (provisional)
+
+* `manure_om.frt` and `manure_db.frt`: `us_sh_sd`, `us_gt_sd`, `us_hr_sd`
+  appended (same order in both files), provisional proxies from ManureDB
+  (University of Minnesota, 2026-11-30 snapshot): lab-submitted solid-class
+  samples, all US regions pooled, medians on a dry-matter basis. Several values
+  of the existing regional records are consistent with this method, but not
+  all. Mineral N is ammonium only, a proxy for ammonium plus nitrate. The
+  mineral share of phosphorus (sheep and goat 0.375, horse 0.25) is a
+  provisional assumption taken from the `fertilizer.frt` fresh-manure records,
+  because ManureDB reports total P only and the source of the existing shares
+  is not recorded. Sheep and goat carbon rest on 9 and 8 samples. A Clayton
+  grazing run on the SWAT+ release candidate deposits the expected N and P for
+  all three. Basis: `docs/sources/2026-12-03_manure_sheep_goat_horse/`.
+* `graze.ops`: the sheep, goat and horse records now name those records instead
+  of `sheep_fr`, `goat_fr`, `horse_fr`, so they should deposit grazing manure on
+  SWAT+ dev. Their descriptions now read `...-Solid_Manure_Proxy`
+  (`Low_Prod_Horsed` corrected to `Low_Prod_Horses`).
+* `metadata/external_sources.json`: content hashes of `manure_db.frt` and
+  `manure_om.frt` updated; the previous hashes are kept as
+  `upstream_baseline_sha256`, and the ManureDB archive is recorded.
+
 ## 2026-11-30 — plants.plt: integer columns and lignin columns
 
 * `days_mat` and `yrs_mat` are now written as integers (`110`, not

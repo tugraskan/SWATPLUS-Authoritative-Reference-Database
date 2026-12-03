@@ -10,9 +10,10 @@
       "reproducible": true,
       "status": "available",
       "direct_read": true,
-      "notes": "Manure nutrient database, read directly by SWAT+ (hard-coded filename). Not managed by the official SWAT+ Editor dataset (no manure table in swatplus_datasets.sqlite), so it is supplied here rather than regenerated.",
-      "content_sha256": "ba741042e0e0f7eaf7540540b46758ad6921d5ed938bcbeb8ca5a60ee32e1760",
-      "date": "2026-08-05"
+      "notes": "Manure nutrient database, read directly by SWAT+ (hard-coded filename). Not managed by the official SWAT+ Editor dataset (no manure table in swatplus_datasets.sqlite), so it is supplied here rather than regenerated. Rows us_sh_sd, us_gt_sd and us_hr_sd (appended 2026-12-03, same order as in manure_om.frt) are provisional proxies derived from ManureDB (University of Minnesota) archive ManureDB-Archive-DevelopmentSnapshot-2026-11-30.csv, https://manuredb.umn.edu/archives/ManureDB-Archive-DevelopmentSnapshot-2026-11-30.csv.zip, CSV SHA-256 1f0f557fce92eee5b84b060f5076389b49befba2b87ac2e69e8bab58ed6e63e1; method, assumptions and script in docs/sources/2026-12-03_manure_sheep_goat_horse/. Clayton grazing run on the SWAT+ release candidate c32bcd3 (2026-12-03) deposits the expected N and P. upstream_baseline_sha256 is the file as supplied from the SWAT+ reference distribution before that change.",
+      "content_sha256": "def86bb96518d914fa14e078eadce32313e711a3656f2596a8549eccff0f6ad5",
+      "upstream_baseline_sha256": "ba741042e0e0f7eaf7540540b46758ad6921d5ed938bcbeb8ca5a60ee32e1760",
+      "date": "2026-12-03"
     },
     {
       "file_name": "manure_om.frt",
@@ -23,9 +24,10 @@
       "reproducible": true,
       "status": "available",
       "direct_read": true,
-      "notes": "Manure organic-matter database, read directly by SWAT+ (hard-coded filename). Not managed by the official SWAT+ Editor dataset. manure_db.frt org_min values reference names in this file (validated by scripts/validate_database_files.py).",
-      "content_sha256": "20918504f020bee734c12ad9c2a5a79cb11b9744f051362ca29686c7a9a5e357",
-      "date": "2026-08-05"
+      "notes": "Manure organic-matter database, read directly by SWAT+ (hard-coded filename). Not managed by the official SWAT+ Editor dataset. manure_db.frt org_min values reference names in this file (validated by scripts/validate_database_files.py). Rows us_sh_sd, us_gt_sd and us_hr_sd (appended 2026-12-03, same order as in manure_db.frt) are provisional proxies derived from ManureDB (University of Minnesota) archive ManureDB-Archive-DevelopmentSnapshot-2026-11-30.csv, https://manuredb.umn.edu/archives/ManureDB-Archive-DevelopmentSnapshot-2026-11-30.csv.zip, CSV SHA-256 1f0f557fce92eee5b84b060f5076389b49befba2b87ac2e69e8bab58ed6e63e1; method, assumptions and script in docs/sources/2026-12-03_manure_sheep_goat_horse/. Clayton grazing run on the SWAT+ release candidate c32bcd3 (2026-12-03) deposits the expected N and P. upstream_baseline_sha256 is the file as supplied from the SWAT+ reference distribution before that change.",
+      "content_sha256": "fa8f71edc4596d7e6dbb608a1c8bc6e2c5272890dd5d8072cfeac80ec57d450f",
+      "upstream_baseline_sha256": "20918504f020bee734c12ad9c2a5a79cb11b9744f051362ca29686c7a9a5e357",
+      "date": "2026-12-03"
     },
     {
       "file_name": "transplant.ops",
