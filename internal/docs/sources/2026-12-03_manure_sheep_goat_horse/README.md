@@ -5,8 +5,8 @@ sheep, goat and horse records in `graze.ops` now name them. Before this, those s
 grazing records named `sheep_fr`, `goat_fr` and `horse_fr`, which have no
 `manure_db.frt` record, so SWAT+ dev applied no grazing manure for them, without a warning.
 
-The new rows are provisional proxies built from lab-submitted solid manure. They have not
-been run-tested in SWAT+.
+The new rows are provisional proxies built from lab-submitted solid manure. A SWAT+ run
+confirms that grazing now deposits their N and P (see Model check).
 
 | Record | Samples (moisture / carbon / ammonium-N / total N / P2O5) | frac_water | fcbn | fminn | fminp | forgn | forgp |
 |---|---|---|---|---|---|---|---|
@@ -91,8 +91,24 @@ grazing.
    values (`sheep_fr` mineral N 0.014, `us_sh_sd` 0.0011).
 7. **Snapshot.** Values change slightly with each ManureDB snapshot.
 
-## Not yet checked
+## Model check (2026-12-03)
 
-No SWAT+ run uses these rows yet. Before release, a grazing run (for example the refdata
-Clayton set with a `sheep_high` operation) should confirm that `grzn` and `grzp` are
-non-zero and match the rows.
+SWAT+ release candidate `c32bcd3` (swatplus `plants-58col` branch; gfortran 12.2 Release,
+executable SHA-256 `89f3c934a5dbb0da...`) on copies of its `refdata/Clayton`, 2008 only,
+with `graze.ops`, `manure_db.frt` and `manure_om.frt` from this commit and one added
+operation `graz 7 15 0 <record> null 30` (corn), daily `hru_nb` output. All runs ended
+normally with empty stderr. Each run grazed 15 July to 13 August 2008 (30 days), and on
+every one of those days `grzn` and `grzp` equal `man_amt` (0.95) times the row's N and P,
+to the 3 decimals the output file shows:
+
+| Operation | Record | Daily grzn / grzp, expected | Output | 30-day total N / P (kg/ha) |
+|---|---|---|---|---|
+| `dairy_high` (control) | `mw_da_sd` | 0.013740 / 0.002643 | 0.014 / 0.003 | 0.42 / 0.09 |
+| `sheep_high` | `us_sh_sd` | 0.022864 / 0.006761 | 0.023 / 0.007 | 0.69 / 0.21 |
+| `goats_high` | `us_gt_sd` | 0.022092 / 0.005785 | 0.022 / 0.006 | 0.66 / 0.18 |
+| `horses_high` | `us_hr_sd` | 0.013220 / 0.003736 | 0.013 / 0.004 | 0.39 / 0.12 |
+| `sheep_high`, previous files (`sheep_fr`) | none | 0 / 0 | 0 / 0 | 0 / 0 |
+
+The last row reproduces the original gap: the grazing operation runs (it is in
+`mgt_out.txt`) but deposits no manure. The run checks the data path only; it says nothing
+about whether the values are realistic.

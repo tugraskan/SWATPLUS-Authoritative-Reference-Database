@@ -20,8 +20,9 @@ request.
   mineral share of phosphorus (sheep and goat 0.375, horse 0.25) is a
   provisional assumption taken from the `fertilizer.frt` fresh-manure records,
   because ManureDB reports total P only and the source of the existing shares
-  is not recorded. Sheep and goat carbon rest on 9 and 8 samples. Not yet
-  run-tested in SWAT+. Basis: `docs/sources/2026-12-03_manure_sheep_goat_horse/`.
+  is not recorded. Sheep and goat carbon rest on 9 and 8 samples. A Clayton
+  grazing run on the SWAT+ release candidate deposits the expected N and P for
+  all three. Basis: `docs/sources/2026-12-03_manure_sheep_goat_horse/`.
 * `graze.ops`: the sheep, goat and horse records now name those records instead
   of `sheep_fr`, `goat_fr`, `horse_fr`, so they should deposit grazing manure on
   SWAT+ dev. Their descriptions now read `...-Solid_Manure_Proxy`
