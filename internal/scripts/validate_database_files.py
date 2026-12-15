@@ -269,8 +269,9 @@ def _check_name_keyed(P: Problems, name: str, path: Path, fmt: str) -> None:
                           f"non-numeric value '{rec.fields[idx]}' in column "
                           f"'{cols[idx]}'", record=rec.name, line=rec.line_no)
             # (9) integer fields: a list-directed Fortran read of '110.00000'
-            # into an integer fails, and SWAT+ dev's plant reader (carbon off)
-            # ignores that failure and keeps defaults for the rest of the line
+            # into an integer fails. SWAT+ dev's plant reader stops on that line
+            # since swatplus #387 (6cdf52a); before, with carbon off, it ignored
+            # the failure and kept defaults for the rest of the line
             for idx in schema.get("integer", []):
                 if idx < len(rec.fields) and not is_integer(rec.fields[idx]):
                     P.err(name,

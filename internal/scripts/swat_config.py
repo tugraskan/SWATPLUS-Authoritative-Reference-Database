@@ -229,8 +229,8 @@ FILE_SCHEMAS = {
         # parameters with avg_lig_frac, ab_lig_frac, bg_lig_frac inserted as
         # columns 54-56 (0-based 53-55), then a text class and description.
         # Columns 28, 50, 52, 53 are leaf_bm_fr (lmf_mat), rt_depco, rsd_cov
-        # (ero_rsdfac), bio_cov (ero_biofac). SWAT+ dev stops on this file
-        # with carbon off (a number in column 54).
+        # (ero_rsdfac), bio_cov (ero_biofac). Since swatplus #387 (6cdf52a) dev
+        # reads this layout with carbon on or off and stops on a line it cannot read.
         columns=['name', 'plnt_typ', 'gro_trig', 'nfix_co',
                  'days_mat', 'bm_e', 'harv_idx', 'lai_pot',
                  'frac_hu1', 'lai_max1', 'frac_hu2', 'lai_max2',

@@ -9,6 +9,53 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-12-15 — dev checked against swatplus dev 5d5a7a53
+
+* swatplus #387 (`6cdf52a`, 2026-12-14) is merged: SWAT+ dev reads
+  `plants.plt` in one 58-column layout with carbon on or off, and stops with
+  `ERROR: plants.plt plant <name> could not be read` in `diagnostics.out` on a
+  line it cannot read, instead of skipping it silently. The README, the
+  `plants.plt` schema comment and the integer-column validation comment no
+  longer say that dev stops on this file with carbon off or ignores a failed
+  line. The data is unchanged.
+* A gfortran build of swatplus `5d5a7a53` ran the refdata Clayton project
+  (2008–2010) with every file here swapped in and named in `file.cio`, once with
+  `carbon = 2` and once with `carbon = 0`. Both runs completed with the same
+  warnings as the `9ad57fee` run, SWAT+ opened every file but `salt.slt` and
+  `metals.mtl`, and corn and soybean yields were nonzero in every harvest year
+  (2008 corn 13.51 and 12.43 t/ha, 2009 soybean 3.23 and 3.28, 2010 corn 15.81
+  and 17.60, carbon 2 and 0).
+* `plant_parm_read.f90` is the only reader of these files that changed between
+  `9ad57fee` and `5d5a7a53`.
+* `metadata/schema_drift_waivers.json`: the `herb_perennial` review note is
+  rechecked at `5d5a7a53`.
+
+## 2026-12-13 — dev checked against swatplus dev 9ad57fee
+
+* `manure_db.frt`: the 80 regional records with `np_`, `nw_`, `se_`, `sp_` and
+  `sw_` names no longer end in an underscore (`np_bf_lq_` is now `np_bf_lq`),
+  so each name equals its `org_min` record. swatplus `bce5372` (2026-12-01) made
+  the same change in `refdata/Ames_sub1/manure_db.frt`, and the 80 lines now
+  match that file byte for byte. swatplus `refdata/Clayton` still has the old
+  names. No other file here names these records. `metadata/external_sources.json`
+  records the new content hash.
+* A gfortran build of swatplus `9ad57fee` ran the refdata Clayton project
+  (2008–2010, `carbon = 2`) with every file here swapped in and named in
+  `file.cio`. SWAT+ opened all but `salt.slt` and `metals.mtl` and completed
+  the run. Apart from the two messages the stock project also prints, its
+  warnings name only Clayton's own `mi_n` and `mi_p` fertilizers,
+  which are not in `fertilizer.frt`, and the `sprinkler_ilm` irrigation
+  records of `lum.dtl` (review note of 2026-11-28). Corn and soybean
+  yields were nonzero in every harvest year.
+* No reader of these files changed between `aa4179fe` and `9ad57fee`. Changes
+  in that span alter how some values are used, not the file layouts:
+  `pesticide.pes` `koc`, `mol_wt` and `ben_act_dep`, and the HRU pathogen
+  routines, which now select `pathogens.pth` records by the names in
+  `constituents.cs`.
+* `plants.plt` is unchanged and was not reviewed against the plant growth and
+  water uptake changes in swatplus dev since `aa4179fe`; the open swatplus
+  pull request #387 covers that file.
+
 ## 2026-12-03 — manure records for sheep, goat and horse grazing (provisional)
 
 * `manure_om.frt` and `manure_db.frt`: `us_sh_sd`, `us_gt_sd`, `us_hr_sd`
