@@ -9,6 +9,27 @@ ZIPs. Accepted changes accumulate on `main` and are periodically copied into a
 patched SWAT+ Editor `swatplus_datasets.sqlite` for an upstream Editor pull
 request.
 
+## 2026-12-15 — dev checked against swatplus dev 5d5a7a53
+
+* swatplus #387 (`6cdf52a`, 2026-12-14) is merged: SWAT+ dev reads
+  `plants.plt` in one 58-column layout with carbon on or off, and stops with
+  `ERROR: plants.plt plant <name> could not be read` in `diagnostics.out` on a
+  line it cannot read, instead of skipping it silently. The README, the
+  `plants.plt` schema comment and the integer-column validation comment no
+  longer say that dev stops on this file with carbon off or ignores a failed
+  line. The data is unchanged.
+* A gfortran build of swatplus `5d5a7a53` ran the refdata Clayton project
+  (2008–2010) with every file here swapped in and named in `file.cio`, once with
+  `carbon = 2` and once with `carbon = 0`. Both runs completed with the same
+  warnings as the `9ad57fee` run, SWAT+ opened every file but `salt.slt` and
+  `metals.mtl`, and corn and soybean yields were nonzero in every harvest year
+  (2008 corn 13.51 and 12.43 t/ha, 2009 soybean 3.23 and 3.28, 2010 corn 15.81
+  and 17.60, carbon 2 and 0).
+* `plant_parm_read.f90` is the only reader of these files that changed between
+  `9ad57fee` and `5d5a7a53`.
+* `metadata/schema_drift_waivers.json`: the `herb_perennial` review note is
+  rechecked at `5d5a7a53`.
+
 ## 2026-12-13 — dev checked against swatplus dev 9ad57fee
 
 * `manure_db.frt`: the 80 regional records with `np_`, `nw_`, `se_`, `sp_` and
